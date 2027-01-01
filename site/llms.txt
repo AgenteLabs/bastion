@@ -17,4 +17,4 @@
 - https://flashylabs.github.io/bastion/.well-known/flashyos-charter.json — the AAO charter this org is provisioned from.
 - https://flashylabs.github.io/bastion/.well-known/directory.json — this org's directory/1 node.
 
-The machine twin is maintained at https://github.com/FlashyLabs/bastion; this repository is https://github.com/FlashyLabs/bastion.
+The machine twin is maintained at https://github.com/AgenteLabs/bastion; this repository is https://github.com/AgenteLabs/bastion.
